@@ -1,0 +1,14 @@
+def indice_de(tareas, numero):
+    """Convierte el número escrito en un índice de la lista."""
+    if not numero.isdecimal():
+        raise ValueError("Escribe el número de una tarea")
+    if not 1 <= int(numero) <= len(tareas):
+        raise ValueError(f"No hay ninguna tarea {numero}")
+    return int(numero) - 1
+
+
+def agregar(tareas, texto):
+    """Añade una tarea pendiente al final."""
+    if texto == "":
+        raise ValueError("Falta el texto de la tarea")
+    tareas.append({"texto": texto, "hecha": False})

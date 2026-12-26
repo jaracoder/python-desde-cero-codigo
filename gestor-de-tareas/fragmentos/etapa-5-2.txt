@@ -1,0 +1,19 @@
+def cargar(nombre):
+    """Devuelve las tareas guardadas, o una lista vacía."""
+    try:
+        with open(nombre, "r", encoding="utf-8") as archivo:
+            datos = json.load(archivo)
+    except FileNotFoundError:
+        return []
+    if type(datos) != list:
+        raise ValueError("no contiene una lista")
+    for dato in datos:
+        if not es_tarea(dato):
+            raise ValueError("hay una tarea incorrecta")
+    return datos
+
+
+def guardar(tareas, nombre):
+    """Escribe todas las tareas en el archivo."""
+    with open(nombre, "w", encoding="utf-8") as archivo:
+        json.dump(tareas, archivo, indent=2, ensure_ascii=False)

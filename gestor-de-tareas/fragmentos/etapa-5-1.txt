@@ -1,0 +1,12 @@
+import json
+
+ARCHIVO = "tareas.json"
+
+
+def es_tarea(dato):
+    """Dice si un dato tiene la forma de una tarea."""
+    if type(dato) != dict:
+        return False
+    texto_correcto = type(dato.get("texto")) == str
+    estado_correcto = type(dato.get("hecha")) == bool
+    return texto_correcto and estado_correcto

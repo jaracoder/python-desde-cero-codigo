@@ -1,0 +1,432 @@
+PYTHON DESDE CERO · ÍNDICE DE ARCHIVOS
+
+EJEMPLOS
+
+  1.1  ejemplos/capitulo-01/ejemplo-01-01.py  ·  ejecutable
+  1.2  ejemplos/capitulo-01/ejemplo-01-02.py  ·  ejecutable
+  1.3  ejemplos/capitulo-01/ejemplo-01-03.py  ·  ejecutable
+  1.4  ejemplos/capitulo-01/ejemplo-01-04.py  ·  ejecutable
+  1.5  ejemplos/capitulo-01/ejemplo-01-05.py  ·  ejecutable
+  1.6  ejemplos/capitulo-01/ejemplo-01-06.py  ·  error intencionado · SyntaxError
+  1.7  ejemplos/capitulo-01/ejemplo-01-07.py  ·  ejecutable
+  1.8  ejemplos/capitulo-01/ejemplo-01-08.py  ·  ejecutable
+
+  2.1  ejemplos/capitulo-02/ejemplo-02-01.py  ·  ejecutable
+  2.2  ejemplos/capitulo-02/ejemplo-02-02.py  ·  ejecutable
+  2.3  ejemplos/capitulo-02/ejemplo-02-03.py  ·  ejecutable
+  2.4  ejemplos/capitulo-02/ejemplo-02-04.py  ·  error intencionado · NameError
+  2.5  ejemplos/capitulo-02/ejemplo-02-05.py  ·  ejecutable
+  2.6  ejemplos/capitulo-02/ejemplo-02-06.py  ·  ejecutable
+  2.7  ejemplos/capitulo-02/ejemplo-02-07.py  ·  teclado
+  2.8  ejemplos/capitulo-02/ejemplo-02-08.py  ·  teclado
+  2.9  ejemplos/capitulo-02/ejemplo-02-09.py  ·  teclado
+ 2.10  ejemplos/capitulo-02/ejemplo-02-10.py  ·  ejecutable
+ 2.11  ejemplos/capitulo-02/ejemplo-02-11.py  ·  ejecutable
+ 2.12  ejemplos/capitulo-02/ejemplo-02-12.py  ·  ejecutable
+ 2.13  ejemplos/capitulo-02/ejemplo-02-13.py  ·  ejecutable
+ 2.14  ejemplos/capitulo-02/ejemplo-02-14.py  ·  ejecutable
+ 2.15  ejemplos/capitulo-02/ejemplo-02-15.py  ·  ejecutable
+ 2.16  ejemplos/capitulo-02/ejemplo-02-16.py  ·  ejecutable
+ 2.17  ejemplos/capitulo-02/ejemplo-02-17.py  ·  ejecutable
+ 2.18  ejemplos/capitulo-02/ejemplo-02-18.py  ·  ejecutable
+ 2.19  ejemplos/capitulo-02/ejemplo-02-19.py  ·  ejecutable
+
+  3.1  ejemplos/capitulo-03/ejemplo-03-01.py  ·  ejecutable
+  3.2  ejemplos/capitulo-03/ejemplo-03-02.py  ·  ejecutable
+  3.3  ejemplos/capitulo-03/ejemplo-03-03.py  ·  ejecutable
+  3.4  ejemplos/capitulo-03/ejemplo-03-04.py  ·  teclado
+  3.5  ejemplos/capitulo-03/ejemplo-03-05.py  ·  teclado
+  3.6  ejemplos/capitulo-03/ejemplo-03-06.py  ·  teclado
+  3.7  ejemplos/capitulo-03/ejemplo-03-07.py  ·  error intencionado · ValueError
+  3.8  ejemplos/capitulo-03/ejemplo-03-08.py  ·  ejecutable
+  3.9  ejemplos/capitulo-03/ejemplo-03-09.py  ·  ejecutable
+ 3.10  ejemplos/capitulo-03/ejemplo-03-10.py  ·  ejecutable
+ 3.11  ejemplos/capitulo-03/ejemplo-03-11.py  ·  error intencionado · ZeroDivisionError
+ 3.12  ejemplos/capitulo-03/ejemplo-03-12.py  ·  ejecutable
+ 3.13  ejemplos/capitulo-03/ejemplo-03-13.py  ·  ejecutable
+ 3.14  ejemplos/capitulo-03/ejemplo-03-14.py  ·  ejecutable
+ 3.15  ejemplos/capitulo-03/ejemplo-03-15.py  ·  ejecutable
+ 3.16  ejemplos/capitulo-03/ejemplo-03-16.py  ·  ejecutable
+
+  4.1  ejemplos/capitulo-04/ejemplo-04-01.py  ·  ejecutable
+  4.2  ejemplos/capitulo-04/ejemplo-04-02.py  ·  ejecutable
+  4.3  ejemplos/capitulo-04/ejemplo-04-03.py  ·  ejecutable
+  4.4  ejemplos/capitulo-04/ejemplo-04-04.py  ·  ejecutable
+  4.5  ejemplos/capitulo-04/ejemplo-04-05.py  ·  ejecutable
+  4.6  ejemplos/capitulo-04/ejemplo-04-06.py  ·  error intencionado · IndexError
+  4.7  ejemplos/capitulo-04/ejemplo-04-07.py  ·  ejecutable
+  4.8  ejemplos/capitulo-04/ejemplo-04-08.py  ·  ejecutable
+  4.9  ejemplos/capitulo-04/ejemplo-04-09.py  ·  ejecutable
+ 4.10  ejemplos/capitulo-04/ejemplo-04-10.py  ·  error intencionado · TypeError
+ 4.11  ejemplos/capitulo-04/ejemplo-04-11.py  ·  ejecutable
+ 4.12  ejemplos/capitulo-04/ejemplo-04-12.py  ·  ejecutable
+ 4.13  ejemplos/capitulo-04/ejemplo-04-13.py  ·  ejecutable
+ 4.14  ejemplos/capitulo-04/ejemplo-04-14.py  ·  ejecutable
+ 4.15  ejemplos/capitulo-04/ejemplo-04-15.py  ·  ejecutable
+ 4.16  ejemplos/capitulo-04/ejemplo-04-16.py  ·  ejecutable
+ 4.17  ejemplos/capitulo-04/ejemplo-04-17.py  ·  ejecutable
+ 4.18  ejemplos/capitulo-04/ejemplo-04-18.py  ·  ejecutable
+ 4.19  ejemplos/capitulo-04/ejemplo-04-19.py  ·  ejecutable
+ 4.20  ejemplos/capitulo-04/ejemplo-04-20.py  ·  ejecutable
+
+  5.1  ejemplos/capitulo-05/ejemplo-05-01.py  ·  ejecutable
+  5.2  ejemplos/capitulo-05/ejemplo-05-02.py  ·  ejecutable
+  5.3  ejemplos/capitulo-05/ejemplo-05-03.py  ·  ejecutable
+  5.4  ejemplos/capitulo-05/ejemplo-05-04.py  ·  ejecutable
+  5.5  ejemplos/capitulo-05/ejemplo-05-05.py  ·  teclado
+  5.6  ejemplos/capitulo-05/ejemplo-05-06.py  ·  ejecutable
+  5.7  ejemplos/capitulo-05/ejemplo-05-07.py  ·  teclado
+  5.8  ejemplos/capitulo-05/ejemplo-05-08.py  ·  teclado
+  5.9  ejemplos/capitulo-05/ejemplo-05-09.py  ·  teclado
+ 5.10  ejemplos/capitulo-05/ejemplo-05-10.py  ·  teclado
+ 5.11  ejemplos/capitulo-05/ejemplo-05-11.py  ·  ejecutable
+ 5.12  ejemplos/capitulo-05/ejemplo-05-12.py  ·  ejecutable
+ 5.13  ejemplos/capitulo-05/ejemplo-05-13.py  ·  ejecutable
+ 5.14  ejemplos/capitulo-05/ejemplo-05-14.py  ·  teclado
+ 5.15  ejemplos/capitulo-05/ejemplo-05-15.py  ·  teclado
+ 5.16  ejemplos/capitulo-05/ejemplo-05-16.py  ·  teclado
+ 5.17  ejemplos/capitulo-05/ejemplo-05-17.py  ·  teclado
+ 5.18  ejemplos/capitulo-05/ejemplo-05-18.py  ·  ejecutable
+ 5.19  ejemplos/capitulo-05/ejemplo-05-19.py  ·  teclado
+ 5.20  ejemplos/capitulo-05/ejemplo-05-20.py  ·  ejecutable
+ 5.21  ejemplos/capitulo-05/ejemplo-05-21.py  ·  teclado
+ 5.22  ejemplos/capitulo-05/ejemplo-05-22.py  ·  teclado
+ 5.23  ejemplos/capitulo-05/ejemplo-05-23.py  ·  error intencionado · SyntaxError
+ 5.24  ejemplos/capitulo-05/ejemplo-05-24.py  ·  error intencionado · IndentationError
+
+  6.1  ejemplos/capitulo-06/ejemplo-06-01.py  ·  ejecutable
+  6.2  ejemplos/capitulo-06/ejemplo-06-02.py  ·  ejecutable
+  6.3  ejemplos/capitulo-06/ejemplo-06-03.py  ·  ejecutable
+  6.4  ejemplos/capitulo-06/ejemplo-06-04.py  ·  teclado
+  6.5  ejemplos/capitulo-06/ejemplo-06-05.py  ·  ejecutable
+  6.6  ejemplos/capitulo-06/ejemplo-06-06.py  ·  ejecutable
+  6.7  ejemplos/capitulo-06/ejemplo-06-07.py  ·  ejecutable
+  6.8  ejemplos/capitulo-06/ejemplo-06-08.py  ·  ejecutable
+  6.9  ejemplos/capitulo-06/ejemplo-06-09.py  ·  ejecutable
+ 6.10  ejemplos/capitulo-06/ejemplo-06-10.py  ·  ejecutable
+ 6.11  ejemplos/capitulo-06/ejemplo-06-11.py  ·  ejecutable
+ 6.12  ejemplos/capitulo-06/ejemplo-06-12.py  ·  teclado
+ 6.13  ejemplos/capitulo-06/ejemplo-06-13.py  ·  teclado
+
+  7.1  ejemplos/capitulo-07/ejemplo-07-01.py  ·  ejecutable
+  7.2  ejemplos/capitulo-07/ejemplo-07-02.py  ·  ejecutable
+  7.3  ejemplos/capitulo-07/ejemplo-07-03.py  ·  ejecutable
+  7.4  ejemplos/capitulo-07/ejemplo-07-04.py  ·  ejecutable
+  7.5  ejemplos/capitulo-07/ejemplo-07-05.py  ·  ejecutable
+  7.6  ejemplos/capitulo-07/ejemplo-07-06.py  ·  ejecutable
+  7.7  ejemplos/capitulo-07/ejemplo-07-07.py  ·  ejecutable
+  7.8  ejemplos/capitulo-07/ejemplo-07-08.py  ·  teclado
+  7.9  ejemplos/capitulo-07/ejemplo-07-09.py  ·  ejecutable
+ 7.10  ejemplos/capitulo-07/ejemplo-07-10.py  ·  ejecutable
+ 7.11  ejemplos/capitulo-07/ejemplo-07-11.py  ·  ejecutable
+ 7.12  ejemplos/capitulo-07/ejemplo-07-12.py  ·  ejecutable
+ 7.13  ejemplos/capitulo-07/ejemplo-07-13.py  ·  ejecutable
+ 7.14  ejemplos/capitulo-07/ejemplo-07-14.py  ·  ejecutable
+ 7.15  ejemplos/capitulo-07/ejemplo-07-15.py  ·  ejecutable
+ 7.16  ejemplos/capitulo-07/ejemplo-07-16.py  ·  ejecutable
+ 7.17  ejemplos/capitulo-07/ejemplo-07-17.py  ·  ejecutable
+
+  8.1  ejemplos/capitulo-08/ejemplo-08-01.py  ·  ejecutable
+  8.2  ejemplos/capitulo-08/ejemplo-08-02.py  ·  ejecutable
+  8.3  ejemplos/capitulo-08/ejemplo-08-03.py  ·  error intencionado · IndexError
+  8.4  ejemplos/capitulo-08/ejemplo-08-04.py  ·  ejecutable
+  8.5  ejemplos/capitulo-08/ejemplo-08-05.py  ·  ejecutable
+  8.6  ejemplos/capitulo-08/ejemplo-08-06.py  ·  ejecutable
+  8.7  ejemplos/capitulo-08/ejemplo-08-07.py  ·  ejecutable
+  8.8  ejemplos/capitulo-08/ejemplo-08-08.py  ·  ejecutable
+  8.9  ejemplos/capitulo-08/ejemplo-08-09.py  ·  ejecutable
+ 8.10  ejemplos/capitulo-08/ejemplo-08-10.py  ·  teclado
+ 8.11  ejemplos/capitulo-08/ejemplo-08-11.py  ·  teclado
+ 8.12  ejemplos/capitulo-08/ejemplo-08-12.py  ·  ejecutable
+ 8.13  ejemplos/capitulo-08/ejemplo-08-13.py  ·  ejecutable
+ 8.14  ejemplos/capitulo-08/ejemplo-08-14.py  ·  ejecutable
+ 8.15  ejemplos/capitulo-08/ejemplo-08-15.py  ·  ejecutable
+ 8.16  ejemplos/capitulo-08/ejemplo-08-16.py  ·  teclado
+ 8.17  ejemplos/capitulo-08/ejemplo-08-17.py  ·  teclado
+ 8.18  ejemplos/capitulo-08/ejemplo-08-18.py  ·  teclado
+ 8.19  ejemplos/capitulo-08/ejemplo-08-19.py  ·  ejecutable
+ 8.20  ejemplos/capitulo-08/ejemplo-08-20.py  ·  ejecutable
+ 8.21  ejemplos/capitulo-08/ejemplo-08-21.py  ·  ejecutable
+ 8.22  ejemplos/capitulo-08/ejemplo-08-22.py  ·  ejecutable
+ 8.23  ejemplos/capitulo-08/ejemplo-08-23.py  ·  ejecutable
+ 8.24  ejemplos/capitulo-08/ejemplo-08-24.py  ·  ejecutable
+ 8.25  ejemplos/capitulo-08/ejemplo-08-25.py  ·  ejecutable
+ 8.26  ejemplos/capitulo-08/ejemplo-08-26.py  ·  ejecutable
+ 8.27  ejemplos/capitulo-08/ejemplo-08-27.py  ·  ejecutable
+ 8.28  ejemplos/capitulo-08/ejemplo-08-28.py  ·  ejecutable
+ 8.29  ejemplos/capitulo-08/ejemplo-08-29.py  ·  ejecutable
+ 8.30  ejemplos/capitulo-08/ejemplo-08-30.py  ·  ejecutable
+ 8.31  ejemplos/capitulo-08/ejemplo-08-31.py  ·  ejecutable
+ 8.32  ejemplos/capitulo-08/ejemplo-08-32.py  ·  ejecutable
+ 8.33  ejemplos/capitulo-08/ejemplo-08-33.py  ·  ejecutable
+ 8.34  ejemplos/capitulo-08/ejemplo-08-34.py  ·  ejecutable
+ 8.35  ejemplos/capitulo-08/ejemplo-08-35.py  ·  ejecutable
+ 8.36  ejemplos/capitulo-08/ejemplo-08-36.py  ·  ejecutable
+
+  9.1  ejemplos/capitulo-09/ejemplo-09-01.py  ·  ejecutable
+  9.2  ejemplos/capitulo-09/ejemplo-09-02.py  ·  error intencionado · TypeError
+  9.3  ejemplos/capitulo-09/ejemplo-09-03.py  ·  ejecutable
+  9.4  ejemplos/capitulo-09/ejemplo-09-04.py  ·  ejecutable
+  9.5  ejemplos/capitulo-09/ejemplo-09-05.py  ·  ejecutable
+  9.6  ejemplos/capitulo-09/ejemplo-09-06.py  ·  ejecutable
+  9.7  ejemplos/capitulo-09/ejemplo-09-07.py  ·  ejecutable
+  9.8  ejemplos/capitulo-09/ejemplo-09-08.py  ·  ejecutable
+  9.9  ejemplos/capitulo-09/ejemplo-09-09.py  ·  ejecutable
+ 9.10  ejemplos/capitulo-09/ejemplo-09-10.py  ·  ejecutable
+ 9.11  ejemplos/capitulo-09/ejemplo-09-11.py  ·  ejecutable
+ 9.12  ejemplos/capitulo-09/ejemplo-09-12.py  ·  ejecutable
+ 9.13  ejemplos/capitulo-09/ejemplo-09-13.py  ·  ejecutable
+ 9.14  ejemplos/capitulo-09/ejemplo-09-14.py  ·  ejecutable
+ 9.15  ejemplos/capitulo-09/ejemplo-09-15.py  ·  ejecutable
+ 9.16  ejemplos/capitulo-09/ejemplo-09-16.py  ·  ejecutable
+ 9.17  ejemplos/capitulo-09/ejemplo-09-17.py  ·  error intencionado · TypeError
+ 9.18  ejemplos/capitulo-09/ejemplo-09-18.py  ·  error intencionado · TypeError
+
+ 10.1  ejemplos/capitulo-10/ejemplo-10-01.py  ·  ejecutable
+ 10.2  ejemplos/capitulo-10/ejemplo-10-02.py  ·  ejecutable
+ 10.3  ejemplos/capitulo-10/ejemplo-10-03.py  ·  error intencionado · KeyError
+ 10.4  ejemplos/capitulo-10/ejemplo-10-04.py  ·  ejecutable
+ 10.5  ejemplos/capitulo-10/ejemplo-10-05.py  ·  ejecutable
+ 10.6  ejemplos/capitulo-10/ejemplo-10-06.py  ·  ejecutable
+ 10.7  ejemplos/capitulo-10/ejemplo-10-07.py  ·  ejecutable
+ 10.8  ejemplos/capitulo-10/ejemplo-10-08.py  ·  ejecutable
+ 10.9  ejemplos/capitulo-10/ejemplo-10-09.py  ·  ejecutable
+10.10  ejemplos/capitulo-10/ejemplo-10-10.py  ·  ejecutable
+10.11  ejemplos/capitulo-10/ejemplo-10-11.py  ·  ejecutable
+10.12  ejemplos/capitulo-10/ejemplo-10-12.py  ·  ejecutable
+10.13  ejemplos/capitulo-10/ejemplo-10-13.py  ·  ejecutable
+10.14  ejemplos/capitulo-10/ejemplo-10-14.py  ·  ejecutable
+10.15  ejemplos/capitulo-10/ejemplo-10-15.py  ·  ejecutable
+10.16  ejemplos/capitulo-10/ejemplo-10-16.py  ·  teclado
+10.17  ejemplos/capitulo-10/ejemplo-10-17.py  ·  ejecutable
+10.18  ejemplos/capitulo-10/ejemplo-10-18.py  ·  ejecutable
+10.19  ejemplos/capitulo-10/ejemplo-10-19.py  ·  ejecutable
+10.20  ejemplos/capitulo-10/ejemplo-10-20.py  ·  ejecutable
+10.21  ejemplos/capitulo-10/ejemplo-10-21.py  ·  ejecutable
+10.22  ejemplos/capitulo-10/ejemplo-10-22.py  ·  teclado
+10.23  ejemplos/capitulo-10/ejemplo-10-23.py  ·  error intencionado · RuntimeError
+
+ 11.1  ejemplos/capitulo-11/ejemplo-11-01.py  ·  ejecutable
+ 11.2  ejemplos/capitulo-11/ejemplo-11-02.py  ·  ejecutable
+ 11.3  ejemplos/capitulo-11/ejemplo-11-03.py  ·  error intencionado · NameError
+ 11.4  ejemplos/capitulo-11/ejemplo-11-04.py  ·  ejecutable
+ 11.5  ejemplos/capitulo-11/ejemplo-11-05.py  ·  ejecutable
+ 11.6  ejemplos/capitulo-11/ejemplo-11-06.py  ·  ejecutable
+ 11.7  ejemplos/capitulo-11/ejemplo-11-07.py  ·  error intencionado · TypeError
+ 11.8  ejemplos/capitulo-11/ejemplo-11-08.py  ·  teclado
+ 11.9  ejemplos/capitulo-11/ejemplo-11-09.py  ·  ejecutable
+11.10  ejemplos/capitulo-11/ejemplo-11-10.py  ·  ejecutable
+11.11  ejemplos/capitulo-11/ejemplo-11-11.py  ·  ejecutable
+11.12  ejemplos/capitulo-11/ejemplo-11-12.py  ·  ejecutable
+11.13  ejemplos/capitulo-11/ejemplo-11-13.py  ·  ejecutable
+11.14  ejemplos/capitulo-11/ejemplo-11-14.py  ·  ejecutable
+11.15  ejemplos/capitulo-11/ejemplo-11-15.py  ·  ejecutable
+11.16  ejemplos/capitulo-11/ejemplo-11-16.py  ·  ejecutable
+11.17  ejemplos/capitulo-11/ejemplo-11-17.py  ·  ejecutable
+11.18  ejemplos/capitulo-11/ejemplo-11-18.py  ·  ejecutable
+11.19  ejemplos/capitulo-11/ejemplo-11-19.py  ·  ejecutable
+11.20  ejemplos/capitulo-11/ejemplo-11-20.py  ·  ejecutable
+11.21  ejemplos/capitulo-11/ejemplo-11-21.py  ·  error intencionado · NameError
+11.22  ejemplos/capitulo-11/ejemplo-11-22.py  ·  ejecutable
+11.23  ejemplos/capitulo-11/ejemplo-11-23.py  ·  ejecutable
+11.24  ejemplos/capitulo-11/ejemplo-11-24.py  ·  ejecutable
+11.25  ejemplos/capitulo-11/ejemplo-11-25.py  ·  ejecutable
+11.26  ejemplos/capitulo-11/ejemplo-11-26.py  ·  ejecutable
+11.27  ejemplos/capitulo-11/ejemplo-11-27.py  ·  error intencionado · TypeError
+11.28  ejemplos/capitulo-11/ejemplo-11-28.py  ·  ejecutable
+11.29  ejemplos/capitulo-11/ejemplo-11-29.py  ·  ejecutable
+11.30  ejemplos/capitulo-11/ejemplo-11-30.py  ·  ejecutable
+11.31  ejemplos/capitulo-11/ejemplo-11-31.py  ·  ejecutable
+
+ 12.1  ejemplos/capitulo-12/ejemplo-12-01.py  ·  ejecutable
+ 12.2  ejemplos/capitulo-12/ejemplo-12-02.py  ·  ejecutable
+ 12.3  ejemplos/capitulo-12/ejemplo-12-03.py  ·  ejecutable
+ 12.4  ejemplos/capitulo-12/ejemplo-12-04.py  ·  error intencionado · ModuleNotFoundError
+ 12.5  ejemplos/capitulo-12/ejemplo-12-05.py  ·  error intencionado · NameError
+ 12.6  ejemplos/capitulo-12/ejemplo-12-06.py  ·  error intencionado · AttributeError
+ 12.7  ejemplos/capitulo-12/ejemplo-12-07.py  ·  ejecutable
+ 12.8  ejemplos/capitulo-12/ejemplo-12-08.py  ·  error intencionado · ValueError
+ 12.9  ejemplos/capitulo-12/ejemplo-12-09.py  ·  ejecutable
+12.10  ejemplos/capitulo-12/ejemplo-12-10.py  ·  ejecutable
+12.11  ejemplos/capitulo-12/ejemplo-12-11.py  ·  ejecutable
+12.12  ejemplos/capitulo-12/ejemplo-12-12.py  ·  ejecutable
+12.13  ejemplos/capitulo-12/ejemplo-12-13.py  ·  ejecutable
+12.14  ejemplos/capitulo-12/modulo-1/medidas.py  ·  módulo
+12.15  ejemplos/capitulo-12/modulo-1/viaje.py  ·  requiere medidas.py
+12.16  ejemplos/capitulo-12/modulo-2/medidas.py  ·  módulo
+12.17  ejemplos/capitulo-12/modulo-2/viaje.py  ·  requiere medidas.py
+12.18  ejemplos/capitulo-12/modulo-3/medidas.py  ·  módulo
+12.19  ejemplos/capitulo-12/ejemplo-12-19.py  ·  ejecutable
+12.20  ejemplos/capitulo-12/ejemplo-12-20.py  ·  ejecutable
+12.21  ejemplos/capitulo-12/ejemplo-12-21.py  ·  ejecutable
+12.22  ejemplos/capitulo-12/ejemplo-12-22.py  ·  ejecutable
+12.23  ejemplos/capitulo-12/ejemplo-12-23.py  ·  ejecutable
+12.24  ejemplos/capitulo-12/ejemplo-12-24.py  ·  ejecutable
+
+ 13.1  ejemplos/capitulo-13/ejemplo-13-01.py  ·  error intencionado · ZeroDivisionError
+ 13.2  ejemplos/capitulo-13/ejemplo-13-02.py  ·  teclado
+ 13.3  ejemplos/capitulo-13/ejemplo-13-03.py  ·  error intencionado · ZeroDivisionError
+ 13.4  ejemplos/capitulo-13/ejemplo-13-04.py  ·  teclado
+ 13.5  ejemplos/capitulo-13/ejemplo-13-05.py  ·  ejecutable
+ 13.6  ejemplos/capitulo-13/ejemplo-13-06.py  ·  error intencionado · TypeError, teclado
+ 13.7  ejemplos/capitulo-13/ejemplo-13-07.py  ·  teclado
+ 13.8  ejemplos/capitulo-13/ejemplo-13-08.py  ·  ejecutable
+ 13.9  ejemplos/capitulo-13/ejemplo-13-09.py  ·  error intencionado · ValueError
+13.10  ejemplos/capitulo-13/ejemplo-13-10.py  ·  ejecutable
+13.11  ejemplos/capitulo-13/ejemplo-13-11.py  ·  teclado
+13.12  ejemplos/capitulo-13/ejemplo-13-12.py  ·  ejecutable
+13.13  ejemplos/capitulo-13/ejemplo-13-13.py  ·  ejecutable
+13.14  ejemplos/capitulo-13/ejemplo-13-14.py  ·  ejecutable
+13.15  ejemplos/capitulo-13/ejemplo-13-15.py  ·  error intencionado · AssertionError
+13.16  ejemplos/capitulo-13/ejemplo-13-16.py  ·  ejecutable
+
+ 14.1  ejemplos/capitulo-14/ejemplo-14-01.py  ·  ejecutable
+ 14.2  ejemplos/capitulo-14/ejemplo-14-02.py  ·  usa notas.txt
+ 14.3  ejemplos/capitulo-14/ejemplo-14-03.py  ·  error intencionado · FileNotFoundError
+ 14.4  ejemplos/capitulo-14/ejemplo-14-04.py  ·  ejecutable
+ 14.5  ejemplos/capitulo-14/ejemplo-14-05.py  ·  ejecutable
+ 14.6  ejemplos/capitulo-14/ejemplo-14-06.py  ·  usa notas.txt
+ 14.7  ejemplos/capitulo-14/ejemplo-14-07.py  ·  usa notas.txt
+ 14.8  ejemplos/capitulo-14/ejemplo-14-08.py  ·  usa notas.txt
+ 14.9  ejemplos/capitulo-14/ejemplo-14-09.py  ·  usa notas.txt
+14.10  ejemplos/capitulo-14/ejemplo-14-10.py  ·  usa notas.txt
+14.11  ejemplos/capitulo-14/ejemplo-14-11.py  ·  usa notas.txt
+14.12  ejemplos/capitulo-14/ejemplo-14-12.py  ·  ejecutable
+14.13  ejemplos/capitulo-14/ejemplo-14-13.py  ·  usa compra.txt
+14.14  ejemplos/capitulo-14/ejemplo-14-14.py  ·  error intencionado · TypeError
+14.15  ejemplos/capitulo-14/ejemplo-14-15.py  ·  ejecutable
+14.16  ejemplos/capitulo-14/ejemplo-14-16.py  ·  ejecutable
+14.17  ejemplos/capitulo-14/ejemplo-14-17.py  ·  usa gastos.txt, teclado
+14.18  ejemplos/capitulo-14/ejemplo-14-18.py  ·  usa gastos.txt
+14.19  ejemplos/capitulo-14/ejemplo-14-19.py  ·  usa gastos.txt
+14.20  ejemplos/capitulo-14/ejemplo-14-20.py  ·  usa gastos.txt
+14.21  ejemplos/capitulo-14/ejemplo-14-21.py  ·  usa compra.txt
+14.22  ejemplos/capitulo-14/ejemplo-14-22.py  ·  error intencionado · ValueError, usa notas.txt
+14.23  ejemplos/capitulo-14/ejemplo-14-23.py  ·  usa notas.txt
+14.24  ejemplos/capitulo-14/ejemplo-14-24.py  ·  ejecutable
+14.25  ejemplos/capitulo-14/ejemplo-14-25.py  ·  ejecutable
+14.26  ejemplos/capitulo-14/ejemplo-14-26.py  ·  ejecutable
+14.27  ejemplos/capitulo-14/ejemplo-14-27.py  ·  error intencionado · TypeError
+14.28  ejemplos/capitulo-14/ejemplo-14-28.py  ·  ejecutable
+14.29  ejemplos/capitulo-14/ejemplo-14-29.py  ·  usa platos.json
+14.30  ejemplos/capitulo-14/ejemplo-14-30.py  ·  ejecutable
+
+ 15.1  ejemplos/capitulo-15/ejemplo-15-01.py  ·  ejecutable
+ 15.2  ejemplos/capitulo-15/ejemplo-15-02.py  ·  ejecutable
+ 15.3  ejemplos/capitulo-15/ejemplo-15-03.py  ·  ejecutable
+ 15.4  ejemplos/capitulo-15/ejemplo-15-04.py  ·  ejecutable
+ 15.5  ejemplos/capitulo-15/ejemplo-15-05.py  ·  ejecutable
+ 15.6  ejemplos/capitulo-15/ejemplo-15-06.py  ·  ejecutable
+ 15.7  ejemplos/capitulo-15/ejemplo-15-07.py  ·  error intencionado · TypeError
+ 15.8  ejemplos/capitulo-15/ejemplo-15-08.py  ·  error intencionado · AttributeError
+ 15.9  ejemplos/capitulo-15/ejemplo-15-09.py  ·  ejecutable
+15.10  ejemplos/capitulo-15/ejemplo-15-10.py  ·  ejecutable
+15.11  ejemplos/capitulo-15/ejemplo-15-11.py  ·  ejecutable
+15.12  ejemplos/capitulo-15/ejemplo-15-12.py  ·  ejecutable
+15.13  ejemplos/capitulo-15/ejemplo-15-13.py  ·  error intencionado · TypeError
+15.14  ejemplos/capitulo-15/ejemplo-15-14.py  ·  ejecutable
+15.15  ejemplos/capitulo-15/ejemplo-15-15.py  ·  ejecutable
+15.16  ejemplos/capitulo-15/ejemplo-15-16.py  ·  ejecutable
+15.17  ejemplos/capitulo-15/ejemplo-15-17.py  ·  ejecutable
+15.18  ejemplos/capitulo-15/ejemplo-15-18.py  ·  ejecutable
+15.19  ejemplos/capitulo-15/ejemplo-15-19.py  ·  ejecutable
+
+ 16.1  ejemplos/capitulo-16/ejemplo-16-01.py  ·  teclado
+ 16.2  ejemplos/capitulo-16/ejemplo-16-02.py  ·  ejecutable
+ 16.3  ejemplos/capitulo-16/ejemplo-16-03.py  ·  teclado
+ 16.4  ejemplos/capitulo-16/ejemplo-16-04.py  ·  ejecutable
+ 16.5  ejemplos/capitulo-16/ejemplo-16-05.py  ·  ejecutable
+ 16.6  ejemplos/capitulo-16/ejemplo-16-06.py  ·  teclado
+ 16.7  ejemplos/capitulo-16/ejemplo-16-07.py  ·  teclado
+ 16.8  ejemplos/capitulo-16/gestor.py  ·  módulo
+ 16.9  ejemplos/capitulo-16/mis_tareas.py  ·  requiere gestor.py, teclado
+16.10  ejemplos/capitulo-16/pruebas.py  ·  requiere gestor.py
+
+SOLUCIONES
+
+  1.1  ejercicios/capitulo-01/solucion-01-01.py  ·  ¡Hola mundo!
+  1.2  ejercicios/capitulo-01/solucion-01-02.py  ·  Imprimir líneas en pantalla
+  2.1  ejercicios/capitulo-02/solucion-02-01.py  ·  Leer entrada del usuario
+  2.2  ejercicios/capitulo-02/solucion-02-02.py  ·  Almacenar entrada del usuario
+  2.3  ejercicios/capitulo-02/solucion-02-03.py  ·  Comentarios
+  2.4  ejercicios/capitulo-02/solucion-02-04.py  ·  Intercambiar dos variables
+  3.1  ejercicios/capitulo-03/solucion-03-01.py  ·  Multiplicación de tres factores
+  3.2  ejercicios/capitulo-03/solucion-03-02.py  ·  División entera y resto
+  3.3  ejercicios/capitulo-03/solucion-03-03.py  ·  Orden de prioridad
+  3.4  ejercicios/capitulo-03/solucion-03-04.py  ·  Media aritmética
+  3.5  ejercicios/capitulo-03/solucion-03-05.py  ·  De grados Celsius a kelvin y Fahrenheit
+  3.6  ejercicios/capitulo-03/solucion-03-06.py  ·  Dígitos de un número
+  4.1  ejercicios/capitulo-04/solucion-04-01.py  ·  Un número en varios tipos
+  4.2  ejercicios/capitulo-04/solucion-04-02.py  ·  Iniciales
+  4.3  ejercicios/capitulo-04/solucion-04-03.py  ·  Ficha de un texto
+  4.4  ejercicios/capitulo-04/solucion-04-04.py  ·  Cortes de una palabra
+  4.5  ejercicios/capitulo-04/solucion-04-05.py  ·  Factura con formato
+  5.1  ejercicios/capitulo-05/solucion-05-01.py  ·  ¿Es un palíndromo?
+  5.2  ejercicios/capitulo-05/solucion-05-02.py  ·  Positivo o negativo
+  5.3  ejercicios/capitulo-05/solucion-05-03.py  ·  FizzBuzz de un número
+  5.4  ejercicios/capitulo-05/solucion-05-04.py  ·  Año bisiesto
+  5.5  ejercicios/capitulo-05/solucion-05-05.py  ·  Clasificar un triángulo
+  5.6  ejercicios/capitulo-05/solucion-05-06.py  ·  Tarifa de envío por tramos
+  6.1  ejercicios/capitulo-06/solucion-06-01.py  ·  Multiplicar hasta escribir cero
+  6.2  ejercicios/capitulo-06/solucion-06-02.py  ·  Rango de números
+  6.3  ejercicios/capitulo-06/solucion-06-03.py  ·  Tabla de multiplicar
+  6.4  ejercicios/capitulo-06/solucion-06-04.py  ·  Números impares de mayor a menor
+  6.5  ejercicios/capitulo-06/solucion-06-05.py  ·  Suma hasta escribir cero
+  6.6  ejercicios/capitulo-06/solucion-06-06.py  ·  Número primo
+  7.1  ejercicios/capitulo-07/solucion-07-01.py  ·  Múltiplos de 3 y de 5
+  7.2  ejercicios/capitulo-07/solucion-07-02.py  ·  Contar vocales
+  7.3  ejercicios/capitulo-07/solucion-07-03.py  ·  Dibujar un rectángulo
+  7.4  ejercicios/capitulo-07/solucion-07-04.py  ·  Dibujar un triángulo rectángulo
+  7.5  ejercicios/capitulo-07/solucion-07-05.py  ·  Dibujar un cuadrado hueco
+  8.1  ejercicios/capitulo-08/solucion-08-01.py  ·  Lista en orden inverso
+  8.2  ejercicios/capitulo-08/solucion-08-02.py  ·  Buscar en una lista
+  8.3  ejercicios/capitulo-08/solucion-08-03.py  ·  Acrónimo
+  8.4  ejercicios/capitulo-08/solucion-08-04.py  ·  Rotar una lista
+  8.5  ejercicios/capitulo-08/solucion-08-05.py  ·  Ordenación por burbuja
+  8.6  ejercicios/capitulo-08/solucion-08-06.py  ·  Nota media de dos grupos
+  9.1  ejercicios/capitulo-09/solucion-09-01.py  ·  Ordenar estudiantes por nota
+  9.2  ejercicios/capitulo-09/solucion-09-02.py  ·  Eliminar duplicados
+  9.3  ejercicios/capitulo-09/solucion-09-03.py  ·  Letras distintas
+  9.4  ejercicios/capitulo-09/solucion-09-04.py  ·  Comparar listas de invitados
+ 10.1  ejercicios/capitulo-10/solucion-10-01.py  ·  Agenda de contactos
+ 10.2  ejercicios/capitulo-10/solucion-10-02.py  ·  Contar palabras
+ 10.3  ejercicios/capitulo-10/solucion-10-03.py  ·  La cuenta de la cafetería
+ 10.4  ejercicios/capitulo-10/solucion-10-04.py  ·  Media por estudiante
+ 10.5  ejercicios/capitulo-10/solucion-10-05.py  ·  Agrupar palabras por longitud
+ 11.1  ejercicios/capitulo-11/solucion-11-01.py  ·  Saludar y despedirse con parámetros
+ 11.2  ejercicios/capitulo-11/solucion-11-02.py  ·  Contar los espacios de un texto
+ 11.3  ejercicios/capitulo-11/solucion-11-03.py  ·  Sumar los dígitos de un número
+ 11.4  ejercicios/capitulo-11/solucion-11-04.py  ·  Interés con valores por defecto
+ 11.5  ejercicios/capitulo-11/solucion-11-05.py  ·  Segundos a horas y minutos
+ 12.1  ejercicios/capitulo-12/solucion-12-01.py  ·  Suelo, techo y truncado
+ 12.2  ejercicios/capitulo-12/solucion-12-02.py  ·  Máximo común divisor y mínimo común múltiplo
+ 12.3  ejercicios/capitulo-12/solucion-12-03.py  ·  Dado de seis caras
+ 12.4  ejercicios/capitulo-12/solucion-12-04.py  ·  Un archivo con funciones reutilizables
+ 12.5  ejercicios/capitulo-12/solucion-12-05.py  ·  Palabras más comunes
+ 13.1  ejercicios/capitulo-13/solucion-13-01.py  ·  Capturar una división entre cero
+ 13.2  ejercicios/capitulo-13/solucion-13-02.py  ·  Convertir sin que el programa se detenga
+ 13.3  ejercicios/capitulo-13/solucion-13-03.py  ·  Reintentar hasta acertar
+ 13.4  ejercicios/capitulo-13/solucion-13-04.py  ·  Raíz cuadrada validada
+ 13.5  ejercicios/capitulo-13/solucion-13-05.py  ·  Seguir un bucle con trazas
+ 13.6  ejercicios/capitulo-13/solucion-13-06.py  ·  Clasificar edades: valores límite
+ 14.1  ejercicios/capitulo-14/solucion-14-01.py  ·  Escribir en un archivo de texto
+ 14.2  ejercicios/capitulo-14/solucion-14-02.py  ·  Leer un archivo de texto
+ 14.3  ejercicios/capitulo-14/solucion-14-03.py  ·  Contar las palabras de un archivo
+ 14.4  ejercicios/capitulo-14/solucion-14-04.py  ·  Leer un objeto JSON
+ 14.5  ejercicios/capitulo-14/solucion-14-05.py  ·  Crear un JSON
+ 15.1  ejercicios/capitulo-15/solucion-15-01.py  ·  Creación de clases y objetos
+ 15.2  ejercicios/capitulo-15/solucion-15-02.py  ·  Personas que se presentan
+ 15.3  ejercicios/capitulo-15/solucion-15-03.py  ·  Cuenta bancaria
+ 15.4  ejercicios/capitulo-15/solucion-15-04.py  ·  Jerarquía de empleados
+ 16.1  ejercicios/capitulo-16/agenda/solucion-16-01.py  ·  Agenda de contactos
+ 16.2  ejercicios/capitulo-16/tareas-numeradas/solucion-16-02.py  ·  Lista de tareas con números fijos
+
+ANEXO A
+
+  Bloque 1  anexos/anexo-a/01-condiciones-fragmento.txt  ·  requiere edad
+  Bloque 2  anexos/anexo-a/02.py  ·  ejecutable
+  Bloque 3  anexos/anexo-a/03.py  ·  ejecutable
+  Bloque 4  anexos/anexo-a/04.py  ·  ejecutable
+  Bloque 5  anexos/anexo-a/05.py  ·  ejecutable
+  Bloque 6  anexos/anexo-a/06.py  ·  ejecutable
+  Bloque 7  anexos/anexo-a/07.py  ·  ejecutable

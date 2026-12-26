@@ -1,0 +1,15 @@
+def ejecutar(tareas, orden, resto):
+    """Cumple una orden. Lanza ValueError si no es válida."""
+    if orden == "añadir":
+        agregar(tareas, resto)
+        print("Añadida:", resto)
+    elif orden == "ver":
+        mostrar(buscar(tareas, ""))
+    elif orden == "hecha":
+        print("Hecha:", completar(tareas, resto))
+    elif orden == "borrar":
+        print("Borrada:", borrar(tareas, resto))
+    elif orden == "buscar":
+        mostrar(buscar(tareas, resto))
+    else:
+        raise ValueError(f"No conozco la orden {orden}")

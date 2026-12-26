@@ -1,0 +1,94 @@
+PYTHON DESDE CERO
+Código del libro · Juan Antonio Ripoll Armengol
+
+Descomprime el ZIP antes de abrir los programas. Necesitas Python 3.14.
+No necesitas Internet, una cuenta ni paquetes adicionales. Conserva el ZIP
+original para poder recuperar cualquier archivo que cambies.
+
+LICENCIA
+
+El código de este paquete se ofrece con la licencia MIT. Puedes usarlo,
+modificarlo y compartirlo si conservas LICENSE.txt. El texto y las
+ilustraciones del libro no están incluidos en esa licencia.
+
+PRIMEROS PASOS
+
+1. Abre INDICE.txt. Busca el número que aparece en el libro. El ejemplo
+   2.1 está en ejemplos/capitulo-02/ejemplo-02-01.py.
+2. En IDLE, elige File > Open, abre el archivo y pulsa F5. Si usas la
+   terminal, entra primero en la carpeta del programa. Desde la carpeta
+   python-desde-cero puedes probar estos comandos.
+
+   Windows
+       cd ejemplos\capitulo-02
+       py -3.14 ejemplo-02-01.py
+
+   macOS y Linux
+       cd ejemplos/capitulo-02
+       python3.14 ejemplo-02-01.py
+
+3. Si el programa espera, escribe los datos que indica el libro y pulsa
+   Intro tras cada línea. Algunos ejemplos solo definen funciones. Es
+   normal que terminen sin mostrar nada.
+
+EJEMPLOS Y EJERCICIOS
+
+Hay 324 ejemplos numerados y 76 soluciones. Prueba a resolver el ejercicio
+antes de consultar su solución. El índice distingue los módulos, las
+dependencias y los 34 programas que fallan a propósito. Cada error
+intencionado lleva un aviso en la primera línea del archivo. Por eso el
+número de línea del mensaje puede ser uno mayor que en el libro.
+
+En el capítulo 12, conserva juntos viaje.py y medidas.py en cada carpeta
+modulo-1 y modulo-2. Ejecuta viaje.py para ver cómo se importa el módulo.
+La tercera versión de medidas.py se ejecuta directamente en modulo-3.
+En el capítulo 16, gestor.py debe quedarse junto a los dos programas
+que lo importan.
+
+Los programas que escriben archivos pueden sustituir datos. Trabaja dentro
+de la carpeta de cada ejemplo o ejercicio, sin archivos personales.
+
+• Ejemplos del capítulo 14. Empieza en una copia limpia de capitulo-14.
+  Ejecútalos en orden para crear los archivos de los ejemplos siguientes.
+  En 14.17 ejecuta el programa tres veces. Escribe Pan 1.20 la primera,
+  Fruta 3.40 la segunda y Cine 8.00 la tercera. Si vuelves a empezar, usa
+  una copia nueva para no duplicar los gastos.
+• Ejercicios del capítulo 14. La solución 14.1 termina al introducir una
+  línea vacía y escribe output.txt. Las soluciones 14.2, 14.3 y 14.4 leen
+  input.txt, text.txt y persona.json. Están en la carpeta de las soluciones.
+• Ejercicio 16.2. Usa exclusivamente ejercicios/capitulo-16/tareas-numeradas.
+  Empieza sin tareas.json. Su formato es distinto al del gestor. No copies
+  ese archivo de una carpeta a otra.
+
+EL GESTOR DE TAREAS
+
+En gestor-de-tareas hay seis etapas completas, cada una en su carpeta.
+Abre mis_tareas.py en la etapa que estés estudiando. La primera muestra
+una lista. Las siguientes leen órdenes. Escribe salir para terminar.
+Las etapas 2 y 3 todavía permiten errores que se corrigen en la etapa 4.
+A partir de la etapa 5 se guardan las tareas en tareas.json.
+
+Las etapas 4 y 5 reúnen los cambios impresos en el capítulo 16 con las
+funciones que se conservan de la etapa anterior. En fragmentos encontrarás
+el modelo de una tarea (tarea.txt) y los seis cambios de las etapas 4 y 5.
+Son fragmentos de Python para comparar. No los ejecutes como programas
+independientes.
+
+Usa proyecto-final para tus cambios. Es una copia independiente de etapa-6.
+Entra en proyecto-final y ejecuta estos comandos por separado.
+
+   Windows                     macOS y Linux
+   py -3.14 mis_tareas.py       python3.14 mis_tareas.py
+   py -3.14 pruebas.py          python3.14 pruebas.py
+
+Prueba añadir Comprar pan, después ver y por último salir. Al arrancar de
+nuevo, ver debería mostrar la tarea. pruebas.py utiliza prueba.json, que
+es distinto de tareas.json.
+
+ANEXO A
+
+Los siete bloques están en anexos/anexo-a, en el orden de lectura.
+El primero es un fragmento que necesita la variable edad. Para probarlo,
+crea una copia con extensión .py y escribe edad = 70 antes del bloque.
+Ese valor es un dato de prueba. Los seis restantes se ejecutan directamente.
+El sexto escribe notas.txt y datos.json en su propia carpeta de trabajo.

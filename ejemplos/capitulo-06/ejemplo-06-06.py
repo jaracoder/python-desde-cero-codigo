@@ -1,0 +1,2 @@
+for numero in range(5, 0, -2):
+    print(numero)

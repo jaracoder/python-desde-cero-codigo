@@ -1,0 +1,6 @@
+if edad < 12:
+    print("Entrada infantil")
+elif edad < 65:
+    print("Entrada normal")
+else:
+    print("Entrada reducida")

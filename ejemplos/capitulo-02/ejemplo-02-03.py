@@ -1,0 +1,2 @@
+MAX_INTENTOS = 3
+print(MAX_INTENTOS)

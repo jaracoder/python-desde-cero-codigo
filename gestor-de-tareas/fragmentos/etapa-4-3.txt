@@ -1,0 +1,17 @@
+def main():
+    tareas = []
+    print("Órdenes: añadir, ver, hecha, borrar, buscar, salir")
+
+    while True:
+        partes = input("> ").split()
+        if not partes:
+            continue
+        orden = partes[0].lower()
+        if orden == "salir":
+            break
+        try:
+            ejecutar(tareas, orden, " ".join(partes[1:]))
+        except ValueError as error:
+            print("Aviso:", error)
+
+    print("Hasta luego")
